@@ -2,7 +2,7 @@
   "name": "dsh-turn-notify",
   "version": "0.1.1",
   "description": "Native Windows toast with system notification sound when a DeepSeek Harness turn completes.",
-  "license": "MIT",
+  "license": "SEE LICENSE IN LICENSE",
   "author": "XEsx630",
   "repository": {
     "type": "git",

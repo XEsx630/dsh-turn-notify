@@ -1,7 +1,7 @@
 # dsh-turn-notify
 
 [![test](https://github.com/XEsx630/dsh-turn-notify/actions/workflows/test.yml/badge.svg)](https://github.com/XEsx630/dsh-turn-notify/actions/workflows/test.yml)
-[![license: MIT](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
+[![license: MITNC-1.0](https://img.shields.io/badge/license-MITNC--1.0-red.svg)](LICENSE)
 
 DeepSeek Harness 每轮任务结束时，弹出一条真正的 Windows 系统通知（Toast + 提示音）。
 
@@ -68,4 +68,4 @@ node test/simulate.cjs
 
 ## License
 
-[MIT](LICENSE)
+[MITNC-1.0](LICENSE)
